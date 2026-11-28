@@ -1,8 +1,9 @@
 'use client';
 
 import Image from 'next/image';
-import { useEffect, useState } from 'react';
-import { Icon } from '@/components/icon';
+import { useEffect, useState, type AnimationEvent } from 'react';
+import { Icon } from '../icon';
+import { logo } from './site-details';
 
 export function SiteIntro() {
   const [visible, setVisible] = useState(true);
@@ -10,8 +11,14 @@ export function SiteIntro() {
   useEffect(() => {
     const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
     const dismiss = () => setVisible(false);
-    const onMotionChange = () => { if (motion.matches) dismiss(); };
-    const onPageShow = (event: PageTransitionEvent) => { if (event.persisted) dismiss(); };
+
+    function onMotionChange() {
+      if (motion.matches) dismiss();
+    }
+
+    function onPageShow(event: PageTransitionEvent) {
+      if (event.persisted) dismiss();
+    }
 
     if (motion.matches) dismiss();
     // CSS also dismisses the intro if JavaScript is delayed or unavailable.
@@ -30,16 +37,24 @@ export function SiteIntro() {
     };
   }, []);
 
+  function onAnimationEnd(event: AnimationEvent<HTMLDivElement>) {
+    if (event.target === event.currentTarget && event.animationName === 'intro-exit') {
+      setVisible(false);
+    }
+  }
+
   if (!visible) return null;
 
   return (
-    <div className="site-intro" aria-hidden="true" onAnimationEnd={(event) => {
-      if (event.target === event.currentTarget && event.animationName === 'intro-exit') setVisible(false);
-    }}>
+    <div className="site-intro" aria-hidden="true" onAnimationEnd={onAnimationEnd}>
       <div className="site-intro-brand">
         <span className="site-intro-eyebrow">LE MINISTÈRE</span>
-        <Image className="site-intro-logo" src="/images/logo-paulin-detoure.png" alt="" width={1986} height={792} sizes="240px" priority />
-        <div className="site-intro-signature"><span /><Icon name="star" /><span /></div>
+        <Image {...logo} className="site-intro-logo" alt="" sizes="240px" priority />
+        <div className="site-intro-signature">
+          <span />
+          <Icon name="star" />
+          <span />
+        </div>
         <p>La Parole au cœur de la vie.</p>
       </div>
     </div>
