@@ -200,6 +200,13 @@ h3 {
   font-size: 20px;
 }
 
+.link-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .text-link:hover {
     color: #a65e2b;

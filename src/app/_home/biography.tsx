@@ -1,6 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { ExternalLink } from '@/components/external-link';
 import { Icon } from '@/components/icon';
+import { churchLinks } from '@/components/site/site-details';
 
 export function Biography() {
   return (
@@ -29,15 +31,18 @@ export function Biography() {
         <p className="eyebrow"><span className="accent-line" /> UNE VOCATION, PLUSIEURS CHEMINS</p>
         <h2>Connaître Dieu.<br />Et le faire <em>connaître.</em></h2>
         <p className="intro-text">Au cœur de son ministère, une conviction : la connaissance des Écritures nourrit une foi vécue au quotidien.</p>
-        <p>Apôtre, pasteur de Bel-Air Fizi, auteur et conférencier, Paulin Mambwe consacre son ministère à l’enseignement de la Parole et à la formation des enfants de Dieu.</p>
+        <p>Paulin Mambwe est pasteur titulaire et visionnaire du Camp de Jésus-Christ Bel-Air Fizi, à Lubumbashi. Docteur de l’École des Lecteurs de la Bible, il se consacre à l’enseignement de la Parole et à la formation de disciples.</p>
         <div className="role-list">
           <span>Ministère pastoral</span>
           <span>Enseignement biblique</span>
           <span>Écriture & transmission</span>
         </div>
-        <Link className="text-link" href="/a-propos">
-          Découvrir l’homme et son parcours <Icon name="arrow-up-right" />
-        </Link>
+        <div className="link-group">
+          <ExternalLink href={churchLinks.home} className="button dark">Visiter le site de l’église</ExternalLink>
+          <Link className="text-link" href="/a-propos">
+            Découvrir son parcours <Icon name="arrow-right" />
+          </Link>
+        </div>
       </div>
     </section>
   );

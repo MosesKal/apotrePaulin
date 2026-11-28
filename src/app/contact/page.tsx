@@ -1,6 +1,6 @@
-import { Icon } from '@/components/icon';
+import { ExternalLink } from '@/components/external-link';
 import { InteriorPage } from '@/components/interior-page';
-import { churchAboutUrl } from '@/components/site/site-details';
+import { churchLinks } from '@/components/site/site-details';
 
 const heading = {
   label: 'CONTACT & INVITATIONS',
@@ -20,14 +20,9 @@ export default function ContactPage() {
           <p className="eyebrow">RENSEIGNEMENTS</p>
           <h2>Contacter l’église</h2>
           <p>Retrouvez les coordonnées et les informations de contact sur le site de l’église locale.</p>
-          <a
-            href={`${churchAboutUrl}#contact`}
-            target="_blank"
-            rel="noreferrer"
-            className="button dark"
-          >
-            Voir les contacts de Bel-Air Fizi <Icon name="arrow-up-right" />
-          </a>
+          <ExternalLink href={churchLinks.contact} className="button dark">
+            Voir les contacts de Bel-Air Fizi
+          </ExternalLink>
         </div>
         <div className="contact-option">
           <p className="eyebrow">INVITATIONS</p>

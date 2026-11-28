@@ -4,4 +4,11 @@ export const logo = {
   height: 792,
 };
 
-export const churchAboutUrl = 'https://campdejesusbelairfizi.com/fr/a-propos';
+const churchSite = 'https://campdejesusbelairfizi.com/fr';
+
+export const churchLinks = {
+  home: churchSite,
+  contact: `${churchSite}/a-propos#contact`,
+  teachings: `${churchSite}/enseignements`,
+  events: `${churchSite}/evenements`,
+};

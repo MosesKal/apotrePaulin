@@ -413,7 +413,7 @@
   color: #c7d0c4;
 }
 
-.agenda-preview,
+.conference-preview,
 .teaching-preview {
   display: flex;
   align-items: center;
@@ -422,23 +422,23 @@
   border-top: 1px solid var(--line);
 }
 
-.agenda-preview > div,
+.conference-preview > div,
 .teaching-preview > div {
   max-width: 650px;
 }
 
-.agenda-preview h2,
+.conference-preview h2,
 .teaching-preview h2 {
   margin-bottom: 16px;
 }
 
-.agenda-preview p:not(.eyebrow),
+.conference-preview p:not(.eyebrow),
 .teaching-preview p:not(.eyebrow) {
   color: var(--muted);
   font-size: 14px;
 }
 
-.agenda-preview .text-link,
+.conference-preview .text-link,
 .teaching-preview .text-link {
   flex-shrink: 0;
 }
@@ -670,7 +670,7 @@
     font-size: 11px;
   }
 
-  .agenda-preview,
+  .conference-preview,
   .teaching-preview {
     align-items: flex-start;
     flex-direction: column;

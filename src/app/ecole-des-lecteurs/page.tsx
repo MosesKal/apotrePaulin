@@ -1,15 +1,17 @@
 import Link from 'next/link';
+import { ExternalLink } from '@/components/external-link';
 import { Icon } from '@/components/icon';
 import { InteriorPage } from '@/components/interior-page';
+import { schoolYouTube } from '@/features/conferences/program';
 
 const heading = {
   label: 'ÉCOLE DES LECTEURS DE LA BIBLE',
   title: 'Lire. Comprendre. Vivre.',
-  intro: 'Un cadre de formation spirituelle et biblique destiné aux enfants de Dieu.',
+  intro: 'L’École des Lecteurs de la Bible encourage une lecture régulière et complète des Écritures. Retrouvez ses conférences avec l’Apôtre Paulin Mambwe.',
   photo: 'lecture',
 };
 
-export const metadata = { title: heading.title };
+export const metadata = { title: 'École des Lecteurs de la Bible', description: heading.intro };
 
 export default function BibleSchoolPage() {
   return (
@@ -22,7 +24,13 @@ export default function BibleSchoolPage() {
         </div>
         <div className="prose">
           <h2>Une lecture qui transforme la vie.</h2>
-          <p>La mission de l’École des Lecteurs de la Bible est d’encourager une lecture complète, intense et régulière des Écritures afin de connaître Dieu, vivre Sa Parole et Le servir selon Sa volonté.</p>
+          <p>Avec l’Apôtre Paulin Mambwe, docteur de l’École, les conférences bibliques aident les participants à approfondir leur lecture des Écritures et à mettre la Parole en pratique.</p>
+          <div className="link-group">
+            <Link href="/conferences" className="button dark">
+              Voir les conférences <Icon name="play" />
+            </Link>
+            <ExternalLink href={schoolYouTube} className="text-link">Suivre l’École sur YouTube</ExternalLink>
+          </div>
           <details className="faq" open>
             <summary>
               À qui s’adresse l’École ?
@@ -42,9 +50,9 @@ export default function BibleSchoolPage() {
               Comment participer ?
               <Icon name="chevron-down" />
             </summary>
-            <p>Les modalités des prochaines activités seront communiquées ici. Vous pouvez consulter la page contact pour retrouver le point de contact actuellement disponible.</p>
-            <Link href="/contact" className="text-link">
-              Prendre contact <Icon name="arrow-right" />
+            <p>Consultez l’agenda pour connaître les dates et le lieu des rencontres. Sur YouTube, abonnez-vous à la chaîne de l’École pour recevoir les annonces de directs.</p>
+            <Link href="/agenda" className="text-link">
+              Consulter l’agenda <Icon name="arrow-right" />
             </Link>
           </details>
         </div>

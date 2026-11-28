@@ -7,7 +7,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: { default: 'Apôtre Paulin Mambwe | La Parole au cœur de la vie', template: '%s | Paulin Mambwe' },
-  description: 'Découvrez le ministère de l’Apôtre Paulin Mambwe, ses enseignements, ses ouvrages et l’École des Lecteurs de la Bible.',
+  description: 'Ministère de l’Apôtre Paulin Mambwe, pasteur et visionnaire du Camp de Jésus-Christ Bel-Air Fizi. Enseignements et conférences de l’École des Lecteurs de la Bible.',
   icons: {
     icon: [{ url: '/favicon.png?v=3', type: 'image/png', sizes: '1254x1254' }],
     shortcut: '/favicon.png?v=3',

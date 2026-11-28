@@ -1,7 +1,9 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { schoolYouTube } from '@/features/conferences/program';
+import { ExternalLink } from '../external-link';
 import { Icon } from '../icon';
-import { churchAboutUrl, logo } from './site-details';
+import { churchLinks, logo } from './site-details';
 
 export function SiteFooter() {
   return (
@@ -29,10 +31,8 @@ export function SiteFooter() {
         <div>
           <span className="eyebrow">RESTONS EN LIEN</span>
           <Link href="/contact">Contact & invitations <Icon name="arrow-up-right" /></Link>
-          <a href={churchAboutUrl} target="_blank" rel="noreferrer">
-            Église Bel-Air Fizi <Icon name="arrow-up-right" />
-          </a>
-          <p>Une foi qui se nourrit.<br />Une connaissance qui se partage.</p>
+          <ExternalLink href={churchLinks.home}>Site de l’église Bel-Air Fizi</ExternalLink>
+          <ExternalLink href={schoolYouTube}>L’École sur YouTube</ExternalLink>
         </div>
       </div>
       <div className="footer-bottom wrap">

@@ -38,9 +38,14 @@ export function BibleSchool() {
             <p>Mettre la Parole au cœur du quotidien.</p>
           </div>
         </div>
-        <Link className="button dark" href="/ecole-des-lecteurs">
-          Découvrir l’École <Icon name="arrow-up-right" />
-        </Link>
+        <div className="link-group">
+          <Link className="button dark" href="/conferences">
+            Voir les conférences <Icon name="play" />
+          </Link>
+          <Link className="text-link" href="/ecole-des-lecteurs">
+            Découvrir l’École <Icon name="arrow-right" />
+          </Link>
+        </div>
       </div>
     </section>
   );

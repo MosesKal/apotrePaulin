@@ -1,7 +1,9 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { ExternalLink } from '@/components/external-link';
 import { Icon } from '@/components/icon';
 import { InteriorPage } from '@/components/interior-page';
+import { churchLinks } from '@/components/site/site-details';
 
 const heading = {
   label: 'L’HOMME & LE MINISTÈRE',
@@ -29,13 +31,16 @@ export default function AboutPage() {
         <div className="prose">
           <p className="eyebrow">PAULIN MAMBWE</p>
           <h2>Enseigner les Écritures.<br />Former des disciples.</h2>
-          <p>Pasteur de l’église locale Bel-Air Fizi et apôtre dans la Communauté des Églises Le Camp de Jésus-Christ, Paulin Mambwe œuvre à la formation des enfants de Dieu dans la connaissance de Sa Parole.</p>
-          <p>Son ministère se déploie à travers l’enseignement biblique, les conférences et l’écriture. Responsable de l’École des Lecteurs de la Bible, il encourage une lecture complète, intense et régulière des Écritures.</p>
+          <p>Paulin Mambwe est pasteur titulaire et visionnaire de l’église locale Le Camp de Jésus-Christ Bel-Air Fizi, à Lubumbashi, et apôtre dans la Communauté des Églises Le Camp de Jésus-Christ.</p>
+          <p>Docteur de l’École des Lecteurs de la Bible, il encourage une lecture complète et régulière des Écritures. Son ministère se déploie à travers l’enseignement biblique, les conférences et l’écriture.</p>
           <h2>La Parole, au quotidien.</h2>
           <p>Connaître Dieu, vivre Sa Parole et Le servir selon Sa volonté : cette mission donne un sens commun aux différentes dimensions de son ministère.</p>
-          <Link href="/ecole-des-lecteurs" className="text-link">
-            Découvrir l’École des Lecteurs <Icon name="arrow-up-right" />
-          </Link>
+          <div className="link-group">
+            <ExternalLink href={churchLinks.home} className="button dark">Visiter le site de l’église</ExternalLink>
+            <Link href="/ecole-des-lecteurs" className="text-link">
+              Découvrir l’École des Lecteurs <Icon name="arrow-right" />
+            </Link>
+          </div>
         </div>
       </div>
     </InteriorPage>

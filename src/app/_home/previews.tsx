@@ -1,17 +1,18 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { Icon } from '@/components/icon';
+import { ConferenceLiveLink } from '@/features/conferences/conference-live-link';
+import { conferenceReplays } from '@/features/conferences/program';
 
 type PreviewProps = {
-  topic: 'teaching' | 'agenda';
+  topic: 'teaching' | 'conference';
   label: string;
   title: ReactNode;
-  href: string;
-  linkLabel: string;
+  action: ReactNode;
   children: ReactNode;
 };
 
-function Preview({ topic, label, title, href, linkLabel, children }: PreviewProps) {
+function Preview({ topic, label, title, action, children }: PreviewProps) {
   const titleId = `${topic}-preview-title`;
 
   return (
@@ -21,9 +22,7 @@ function Preview({ topic, label, title, href, linkLabel, children }: PreviewProp
         <h2 id={titleId}>{title}</h2>
         <p>{children}</p>
       </div>
-      <Link className="text-link" href={href}>
-        {linkLabel} <Icon name="arrow-up-right" />
-      </Link>
+      {action}
     </section>
   );
 }
@@ -34,24 +33,26 @@ export function TeachingPreview() {
       topic="teaching"
       label="ENSEIGNEMENTS"
       title={<>La Parole à <em>approfondir.</em></>}
-      href="/enseignements"
-      linkLabel="Explorer les enseignements"
+      action={
+        <Link className="text-link" href="/enseignements">
+          Explorer les enseignements <Icon name="arrow-up-right" />
+        </Link>
+      }
     >
-      Les enseignements seront réunis ici dès que leurs vidéos, références bibliques et informations de publication seront validées.
+      Retrouver les enseignements en audio et en vidéo et poursuivre la lecture des Écritures.
     </Preview>
   );
 }
 
-export function AgendaPreview() {
+export function ConferencePreview() {
   return (
     <Preview
-      topic="agenda"
-      label="AGENDA DU MINISTÈRE"
-      title={<>Se retrouver <em>autour de la Parole.</em></>}
-      href="/agenda"
-      linkLabel="Consulter l’agenda"
+      topic="conference"
+      label="CONFÉRENCES DE L’ÉCOLE"
+      title={<>Suivre les directs <em>et les replays.</em></>}
+      action={<ConferenceLiveLink />}
     >
-      Les prochaines rencontres confirmées seront annoncées dans l’agenda, avec leurs dates, lieux et informations pratiques.
+      Retrouvez notamment « {conferenceReplays[0].title} » en replay avec l’Apôtre Paulin Mambwe.
     </Preview>
   );
 }

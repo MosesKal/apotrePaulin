@@ -25,13 +25,20 @@ npm run typecheck
 - Chaque page intérieure a son propre dossier dans `src/app/`, avec son contenu et ses métadonnées. Les pages réutilisent le gabarit `src/components/interior-page.tsx`, et les catalogues en préparation partagent le composant `empty-state.tsx`.
 - `src/components/site/` contient le menu, le pied de page et l’introduction au chargement du document.
 - `src/components/gallery/` contient les données des photographies, les filtres et la visionneuse avec navigation au clavier et retour du focus.
+- `src/features/conferences/` contient le programme, les replays et le lecteur des conférences de l’École des Lecteurs de la Bible.
 - `src/components/icon.tsx` fournit les icônes SVG communes.
 - `src/app/globals.css` charge les feuilles de `src/styles/`. Chaque feuille regroupe ses règles et leurs adaptations mobiles.
 - `public/images/` contient les portraits, les photographies et le logo.
 
-Les livres, enseignements, conférences et événements utilisent des états vides explicites en attendant les contenus validés. L’illustration de livre sur l’accueil est décorative et ne représente pas un ouvrage publié. La page Médias présente les photographies fournies. Aucun formulaire ne simule un envoi. Le contact renvoie au site réel de l’église ; aucun backend, suivi utilisateur ou stockage n’est configuré.
+Le catalogue de livres reste en préparation. La page Enseignements dirige vers la bibliothèque officielle de l’église et les replays de l’École. La page Médias présente les photographies fournies. Les coordonnées sont disponibles sur le site de l’église.
 
 Polices : DM Sans via Google Fonts avec repli Arial ; Georgia pour les titres. Les typographies commerciales de la charte ne sont pas embarquées sans leurs fichiers et droits web. Les photos fournies sont conservées dans `public/images/ministry` ; les deux images de 206 pixels ne sont pas agrandies.
+
+## Conférences de l’École
+
+Mettre à jour `featuredConference` dans `src/features/conferences/program.ts` pour changer la conférence mise en avant dans le lecteur et l’agenda. Pour publier un replay, ajouter son identifiant YouTube, son titre, son édition et sa date au format `AAAA-MM-JJ`. L’accueil met en avant le premier replay de la liste.
+
+Le serveur Next.js lit l’onglet public des directs de la chaîne officielle et met le résultat en cache pendant 45 secondes par instance. L’accueil et la page Conférences vérifient cet état à l’ouverture, puis toutes les minutes. Si YouTube est indisponible ou si les données du direct sont absentes, la conférence mise en avant et les liens YouTube restent accessibles.
 
 ## Rendu mobile
 

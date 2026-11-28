@@ -4,7 +4,7 @@ import { Biography } from './_home/biography';
 import { Conviction, HomeContact } from './_home/closing-sections';
 import { Hero } from './_home/hero';
 import { Pathways } from './_home/pathways';
-import { AgendaPreview, TeachingPreview } from './_home/previews';
+import { ConferencePreview, TeachingPreview } from './_home/previews';
 import { Resources } from './_home/resources';
 
 export default function HomePage() {
@@ -16,7 +16,7 @@ export default function HomePage() {
       <TeachingPreview />
       <Resources />
       <BibleSchool />
-      <AgendaPreview />
+      <ConferencePreview />
       <Conviction />
       <MinistryGallery />
       <HomeContact />
