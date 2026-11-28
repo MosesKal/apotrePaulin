@@ -8,7 +8,7 @@ export function BibleSchool() {
       <div className="school-photo">
         <Image
           src="/images/ministry/lecture.jpg"
-          alt="Paulin Mambwe penché sur les Écritures au pupitre"
+          alt="L’Apôtre Paulin Mambwe penché sur les Écritures au pupitre"
           fill
           sizes="(max-width:760px) 90vw, 45vw"
         />
@@ -19,8 +19,8 @@ export function BibleSchool() {
       </div>
       <div className="school-copy">
         <p className="eyebrow"><span className="accent-line" /> L’ÉCOLE DES LECTEURS DE LA BIBLE</p>
-        <h2>Plus qu’une lecture.<br />Un chemin <em>de vie.</em></h2>
-        <p>Lire la Bible entièrement. La lire régulièrement. Apprendre à connaître Dieu, à vivre Sa Parole et à Le servir selon Sa volonté.</p>
+        <h2>École des Lecteurs<br /><em>de la Bible</em></h2>
+        <p>Une école pour lire toute la Bible, comprendre les Écritures et mettre la Parole en pratique.</p>
         <div className="school-steps">
           <div>
             <span>01</span>

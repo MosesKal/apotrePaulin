@@ -23,11 +23,11 @@ export function HomeContact() {
       <div className="wrap">
         <div>
           <p className="eyebrow">UN ÉCHANGE PEUT TOUT COMMENCER</p>
-          <h2>Et si nous poursuivions<br /><em>le chemin ensemble ?</em></h2>
+          <h2>Contact et<br /><em>invitations</em></h2>
         </div>
         <div>
           <Link className="button dark" href="/contact">
-            Inviter l’Apôtre <Icon name="arrow-up-right" />
+            Joindre le ministère <Icon name="arrow-up-right" />
           </Link>
           <p>Conférence, enseignement ou rencontre biblique.</p>
         </div>

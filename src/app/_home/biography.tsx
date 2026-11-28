@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ExternalLink } from '@/components/external-link';
 import { Icon } from '@/components/icon';
-import { churchLinks } from '@/components/site/site-details';
+import { apostleName, apostleRoles, churchLinks } from '@/components/site/site-details';
 
 export function Biography() {
   return (
@@ -11,7 +11,7 @@ export function Biography() {
         <div className="bio-image">
           <Image
             src="/images/ministry/portrait-ministere.jpg"
-            alt="Paulin Mambwe enseignant au pupitre"
+            alt={`L’${apostleName} enseignant au pupitre`}
             fill
             sizes="(max-width: 760px) 90vw, 40vw"
           />
@@ -24,14 +24,14 @@ export function Biography() {
           </span>
         </div>
         <div className="photo-index">
-          PAULIN MAMBWE / L’HOMME & LE MINISTÈRE
+          {apostleName.toUpperCase()} / L’HOMME & LE MINISTÈRE
         </div>
       </div>
       <div className="bio-copy">
-        <p className="eyebrow"><span className="accent-line" /> UNE VOCATION, PLUSIEURS CHEMINS</p>
-        <h2>Connaître Dieu.<br />Et le faire <em>connaître.</em></h2>
-        <p className="intro-text">Au cœur de son ministère, une conviction : la connaissance des Écritures nourrit une foi vécue au quotidien.</p>
-        <p>Paulin Mambwe est pasteur titulaire et visionnaire du Camp de Jésus-Christ Bel-Air Fizi, à Lubumbashi. Docteur de l’École des Lecteurs de la Bible, il se consacre à l’enseignement de la Parole et à la formation de disciples.</p>
+        <p className="eyebrow"><span className="accent-line" /> LE MINISTÈRE</p>
+        <h2>Apôtre<br /> <em>Paulin Mambwe</em></h2>
+        <p className="intro-text">Il enseigne les Écritures et forme des disciples.</p>
+        <p>L’{apostleName} est {apostleRoles}, à Lubumbashi.</p>
         <div className="role-list">
           <span>Ministère pastoral</span>
           <span>Enseignement biblique</span>

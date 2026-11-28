@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ExternalLink } from '@/components/external-link';
 import { Icon } from '@/components/icon';
 import { InteriorPage } from '@/components/interior-page';
-import { churchLinks } from '@/components/site/site-details';
+import { apostleName, apostleRoles, churchLinks } from '@/components/site/site-details';
 
 const heading = {
   label: 'L’HOMME & LE MINISTÈRE',
@@ -29,9 +29,9 @@ export default function AboutPage() {
           <figcaption>APÔTRE PAULIN MAMBWE · PORTRAIT</figcaption>
         </figure>
         <div className="prose">
-          <p className="eyebrow">PAULIN MAMBWE</p>
+          <p className="eyebrow">{apostleName.toUpperCase()}</p>
           <h2>Enseigner les Écritures.<br />Former des disciples.</h2>
-          <p>Paulin Mambwe est pasteur titulaire et visionnaire de l’église locale Le Camp de Jésus-Christ Bel-Air Fizi, à Lubumbashi, et apôtre dans la Communauté des Églises Le Camp de Jésus-Christ.</p>
+          <p>L’{apostleName} est {apostleRoles}, à Lubumbashi.</p>
           <p>Docteur de l’École des Lecteurs de la Bible, il encourage une lecture complète et régulière des Écritures. Son ministère se déploie à travers l’enseignement biblique, les conférences et l’écriture.</p>
           <h2>La Parole, au quotidien.</h2>
           <p>Connaître Dieu, vivre Sa Parole et Le servir selon Sa volonté : cette mission donne un sens commun aux différentes dimensions de son ministère.</p>

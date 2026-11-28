@@ -34,7 +34,7 @@ export function Resources() {
           <Link href="/conferences" className="editorial-card editorial-event">
             <Image
               src="/images/ministry/predication.jpg"
-              alt="Paulin Mambwe, micro à la main, sur une scène"
+              alt="L’Apôtre Paulin Mambwe, micro à la main, sur une scène"
               fill
               sizes="(max-width:760px) 90vw, 30vw"
             />

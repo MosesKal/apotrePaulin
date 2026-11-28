@@ -3,8 +3,8 @@ import { InteriorPage } from '@/components/interior-page';
 
 const heading = {
   label: 'LIRE & MÉDITER',
-  title: 'La transmission par l’écrit.',
-  intro: 'Les ouvrages de Paulin Mambwe prolongent son ministère d’enseignement et invitent à une réflexion nourrie par les Écritures.',
+  title: 'Ouvrages',
+  intro: 'Les livres de l’Apôtre Paulin Mambwe.',
   photo: 'lecture',
 };
 
@@ -16,7 +16,7 @@ export default function BooksPage() {
       <EmptyState
         icon="book"
         label="UN ESPACE EN PRÉPARATION"
-        title="Le catalogue est en préparation."
+        title="Le catalogue est en préparation"
         href="/contact"
         linkLabel="Se renseigner"
       >

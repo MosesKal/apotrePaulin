@@ -1,3 +1,5 @@
+import { localChurchName } from '@/components/site/site-details';
+
 export type ConferenceVideo = {
   videoId: string;
   title: string;
@@ -17,7 +19,7 @@ export const featuredConference = {
   edition: '35ᵉ conférence biblique',
   dates: '28 et 29 novembre 2026',
   time: '14 h 30 – 18 h, heure de Lubumbashi',
-  venue: 'Église Le Camp de Jésus-Christ Bel-Air Fizi, Lubumbashi',
+  venue: `${localChurchName}, Lubumbashi`,
 };
 
 export const conferenceReplays: readonly ConferenceReplay[] = [

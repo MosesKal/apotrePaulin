@@ -1,3 +1,7 @@
+export const apostleName = 'Apôtre Paulin Mambwe';
+export const localChurchName = 'Église locale de Bel-Air Fizi';
+export const apostleRoles = `apôtre dans la Communauté des Églises Le Camp de Jésus-Christ et pasteur titulaire de l’${localChurchName}`;
+
 export const logo = {
   src: '/images/logo-paulin-detoure.png',
   width: 1986,
