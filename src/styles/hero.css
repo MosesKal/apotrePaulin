@@ -1,0 +1,394 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  color: #fff;
+  background: #1e2622;
+  overflow: hidden;
+}
+
+.hero-photo {
+  position: absolute;
+  right: 0;
+  inset-block: 0;
+  width: 60%;
+  z-index: -3;
+}
+
+.hero-photo img {
+  object-fit: cover;
+  object-position: 50% 36%;
+}
+
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background: linear-gradient(90deg,#19231ff5 0%,#19231fea 22%,#19231fb8 41%,#19231f12 68%),linear-gradient(0deg,#16211fcf 0%,transparent 40%,#19231f18);
+}
+
+.hero-bible-mark {
+  position: absolute;
+  left: 17%;
+  bottom: 11%;
+  z-index: -1;
+  width: min(32vw,450px);
+  height: auto;
+  color: #ffbd59;
+  opacity: .09;
+  transform: rotate(-8deg);
+  pointer-events: none;
+}
+
+.hero-inner {
+  position: relative;
+  min-height: 660px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-copy {
+  max-width: 730px;
+  padding-top: 105px;
+  padding-bottom: 85px;
+  animation: arrive .9s ease both;
+}
+
+.hero .eyebrow {
+  font-size: 9px;
+  color: #e3dbc8;
+  margin-bottom: 28px;
+  letter-spacing: 2.1px;
+}
+
+.hero .accent-line {
+  background: var(--yellow);
+}
+
+.hero h1 {
+  font-size: clamp(57px,5.8vw,84px);
+  line-height: 1.09;
+  margin-bottom: 28px;
+  letter-spacing: -2.7px;
+  text-shadow: 0 2px 25px #17201b40;
+}
+
+.hero h1 em {
+  color: #ffc28b;
+  font-weight: 400;
+}
+
+.hero-slogan {
+  max-width: 590px;
+  margin: 0;
+  padding-left: 18px;
+  border-left: 2px solid #ffbd59a6;
+  color: #e6e9df;
+  font: italic clamp(15px,1.15vw,17px)/1.58 var(--serif);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  margin-top: 35px;
+}
+
+.hero-secondary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 11px;
+}
+
+.circle-arrow {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid #c5ccbf70;
+  border-radius: 50%;
+  font-size: 18px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-secondary:hover .circle-arrow {
+    border-color: var(--yellow);
+  }
+}
+
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid #dae0d52b;
+  padding-block: 21px;
+  font-size: 9px;
+  letter-spacing: 1.7px;
+  color: #d3d9d0;
+}
+
+.hero-bottom a {
+  letter-spacing: .5px;
+}
+
+.hero-bottom a > .icon {
+  margin-left: 20px;
+  color: #ffc28b;
+}
+
+.hero-photo-note {
+  position: absolute;
+  right: 6%;
+  bottom: 140px;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  padding: 20px 25px;
+  background: #25342973;
+  border: 1px solid #ffffff30;
+  -webkit-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+  border-radius: 4px;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.hero-photo-note strong {
+  font-weight: 500;
+}
+
+.tiny-cross {
+  color: #f5bd82;
+  font-size: 29px;
+}
+
+.hero-stars {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.hero-star {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  color: #fff4d979;
+  opacity: var(--star-opacity,1);
+  animation: hero-twinkle 8s ease-in-out infinite;
+}
+
+.hero-star-one {
+  top: 17%;
+  left: 46%;
+  width: 10px;
+  height: 10px;
+  animation-delay: -2s;
+}
+
+.hero-star-two {
+  top: 12%;
+  left: 78%;
+  width: 6px;
+  height: 6px;
+  --star-opacity: .65;
+  animation-duration: 10s;
+  animation-delay: -6s;
+}
+
+.hero-star-three {
+  top: 33%;
+  left: 92%;
+  width: 12px;
+  height: 12px;
+  animation-duration: 9s;
+  animation-delay: -4s;
+}
+
+.hero-star-four {
+  top: 65%;
+  left: 54%;
+  width: 7px;
+  height: 7px;
+  --star-opacity: .7;
+  animation-duration: 7s;
+  animation-delay: -1s;
+}
+
+.hero-star-five {
+  top: 81%;
+  left: 83%;
+  width: 9px;
+  height: 9px;
+  animation-duration: 11s;
+  animation-delay: -8s;
+}
+
+.hero-star-six {
+  top: 49%;
+  left: 42%;
+  width: 5px;
+  height: 5px;
+  --star-opacity: .6;
+  animation-delay: -5s;
+}
+
+@keyframes hero-twinkle {
+  0%,
+  100% {
+    opacity: calc(var(--star-opacity,1) * .4);
+    transform: scale(.85);
+  }
+
+  50% {
+    opacity: var(--star-opacity,1);
+    transform: scale(1);
+  }
+}
+
+@keyframes arrive {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (min-width: 1550px) {
+  .hero-inner {
+    min-height: 730px;
+  }
+
+  .hero-copy {
+    padding-top: 130px;
+  }
+}
+
+@media (max-width: 1150px) {
+  .hero-photo-note {
+    right: 4%;
+    bottom: 115px;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero h1 {
+    font-size: 61px;
+  }
+
+  .hero-copy {
+    max-width: 610px;
+  }
+
+  .hero-photo-note {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero-bible-mark {
+    left: auto;
+    right: -22px;
+    top: 45px;
+    bottom: auto;
+    width: 180px;
+    opacity: .12;
+    transform: rotate(12deg);
+  }
+
+  .hero-inner {
+    min-height: 740px;
+  }
+
+  .hero-photo {
+    width: 100%;
+    height: 470px;
+    bottom: auto;
+    -webkit-mask-image: linear-gradient(#000 0%,#000 72%,transparent 100%);
+    mask-image: linear-gradient(#000 0%,#000 72%,transparent 100%);
+  }
+
+  .hero-photo img {
+    object-position: 50% 16%;
+  }
+
+  .hero-shade {
+    background: linear-gradient(180deg,#15231f33 0%,#15231f4d 34%,#16251fe8 62%,#16251ff5 100%),linear-gradient(90deg,#15231f80,#15231f08);
+  }
+
+  .hero-copy {
+    padding: 285px 0 45px;
+    max-width: 100%;
+  }
+
+  .hero .eyebrow {
+    font-size: 7px;
+    letter-spacing: 1.1px;
+    margin-bottom: 19px;
+  }
+
+  .hero h1 {
+    font-size: clamp(40px,8.3vw,62px);
+    letter-spacing: -1.6px;
+    margin-bottom: 22px;
+  }
+
+  .hero-slogan {
+    font-size: 14px;
+    line-height: 1.55;
+    padding-left: 12px;
+  }
+
+  .actions {
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+  }
+
+  .hero-secondary {
+    font-size: 10px;
+  }
+
+  .hero .button {
+    font-size: 11px;
+    padding: 15px 18px;
+    gap: 20px;
+  }
+
+  .hero-bottom {
+    font-size: 7px;
+    letter-spacing: 1px;
+    padding: 18px 0;
+    gap: 12px;
+  }
+
+  .hero-bottom a {
+    font-size: 8px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .hero-bottom a > .icon {
+    margin-left: 5px;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero h1 {
+    font-size: 37px;
+  }
+
+  .hero-bottom > span {
+    max-width: 155px;
+  }
+
+  .hero-copy {
+    padding-top: 240px;
+  }
+}

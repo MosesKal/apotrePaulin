@@ -21,14 +21,13 @@ npm run typecheck
 
 ## Structure
 
-- `src/app/page.tsx` : accueil.
-- `src/app/[slug]/page.tsx` : biographie, enseignements, livres, conférences, École des Lecteurs, agenda, médias et contact.
-- `src/components/shell.tsx` : navigation mobile et pied de page.
-- `src/components/ministry-gallery.tsx` : galerie avec filtres, agrandissement, navigation au clavier et retour du focus.
-- `src/components/icon.tsx` : icônes SVG communes, indépendantes des polices et des symboles du système.
-- `src/components/site-intro.tsx` : introduction de 1,4 seconde au chargement du document ; aucune répétition lors de la navigation interne. Elle se masque avec les animations réduites, s’efface au premier geste et dispose d’une sortie CSS même sans JavaScript.
-- `src/app/globals.css` : styles responsive et couleurs de la charte.
-- `public/images` : portraits et photographies fournis, logo extrait du PDF.
+- `src/app/page.tsx` assemble les sections de l’accueil définies dans `src/app/_home/`.
+- Chaque page intérieure a son propre dossier dans `src/app/`, avec son contenu et ses métadonnées. Les pages réutilisent le gabarit `src/components/interior-page.tsx`, et les catalogues en préparation partagent le composant `empty-state.tsx`.
+- `src/components/site/` contient le menu, le pied de page et l’introduction au chargement du document.
+- `src/components/gallery/` contient les données des photographies, les filtres et la visionneuse avec navigation au clavier et retour du focus.
+- `src/components/icon.tsx` fournit les icônes SVG communes.
+- `src/app/globals.css` charge les feuilles de `src/styles/`. Chaque feuille regroupe ses règles et leurs adaptations mobiles.
+- `public/images/` contient les portraits, les photographies et le logo.
 
 Les livres, enseignements, conférences et événements utilisent des états vides explicites en attendant les contenus validés. L’illustration de livre sur l’accueil est décorative et ne représente pas un ouvrage publié. La page Médias présente les photographies fournies. Aucun formulaire ne simule un envoi. Le contact renvoie au site réel de l’église ; aucun backend, suivi utilisateur ou stockage n’est configuré.
 

@@ -1,0 +1,282 @@
+.gallery-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.gallery-toolbar h2 {
+  margin-bottom: 0;
+}
+
+.gallery-filters {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.gallery-filter {
+  background: transparent;
+  border: 1px solid #d8dcd2;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 11px;
+  color: var(--ink);
+  min-height: 40px;
+}
+
+.gallery-filter[aria-pressed=true] {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gallery-filter:hover {
+    border-color: #9b6637;
+  }
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.2fr .85fr .85fr 1.2fr;
+  gap: 17px;
+  align-items: start;
+}
+
+.gallery-item {
+  border: 0;
+  background: transparent;
+  text-align: left;
+  padding: 0;
+  color: var(--ink);
+  min-width: 0;
+}
+
+.gallery-image {
+  display: block;
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.gallery-image img {
+  object-fit: cover;
+  transition: transform .4s;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gallery-item:hover img {
+    transform: scale(1.045);
+  }
+}
+
+.gallery-item-predication,
+.gallery-item-culte {
+  margin-top: 35px;
+}
+
+.gallery-item-priere img {
+  object-position: 66% center;
+}
+
+.gallery-item-culte img {
+  object-position: 53% center;
+}
+
+.gallery-expand {
+  font-size: 20px;
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  background: #ffffffed;
+  border-radius: 50%;
+  color: var(--ink);
+}
+
+.gallery-caption {
+  display: block;
+  margin-top: 13px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.gallery-category {
+  display: block;
+  font-size: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #806243;
+  margin-bottom: 4px;
+}
+
+.gallery-dialog {
+  border: 1px solid #ffffff20;
+  border-radius: 5px;
+  padding: 0;
+  width: min(1080px,94vw);
+  max-width: 94vw;
+  max-height: 94vh;
+  max-height: 94dvh;
+  background: #14221a;
+  color: white;
+  overflow: auto;
+}
+
+.gallery-dialog::backdrop {
+  background: #0c1610e8;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.gallery-dialog-inner {
+  position: relative;
+  padding: 50px 65px 20px;
+}
+
+.gallery-dialog figure {
+  margin: 0;
+  text-align: center;
+}
+
+.gallery-full-image {
+  display: block;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  max-height: 72vh;
+  max-height: 72dvh;
+  object-fit: contain;
+  margin: auto;
+}
+
+.gallery-lightbox-caption {
+  display: flex;
+  gap: 20px;
+  justify-content: space-between;
+  text-align: left;
+  font-size: 12px;
+  margin-top: 16px;
+}
+
+.gallery-close,
+.gallery-prev,
+.gallery-next {
+  font-size: 24px;
+  position: absolute;
+  border: 1px solid #ffffff50;
+  background: #1d3329;
+  color: white;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.gallery-close {
+  right: 12px;
+  top: 8px;
+}
+
+.gallery-prev {
+  left: 12px;
+  top: 45%;
+}
+
+.gallery-next {
+  right: 12px;
+  top: 45%;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .gallery-dialog button:hover {
+    background: #49634a;
+  }
+}
+
+@media (max-width: 1150px) {
+  .gallery-grid {
+    gap: 12px;
+  }
+
+  .gallery-image {
+    height: 260px;
+  }
+}
+
+@media (max-width: 900px) {
+  .gallery-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .gallery-image {
+    height: 330px;
+  }
+
+  .gallery-item-predication,
+  .gallery-item-culte {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .gallery-toolbar {
+    flex-direction: column;
+    align-items: start;
+    gap: 25px;
+  }
+
+  .gallery-grid {
+    gap: 20px 12px;
+  }
+
+  .gallery-image {
+    height: 230px;
+  }
+
+  .gallery-caption {
+    font-size: 10px;
+  }
+
+  .gallery-category {
+    font-size: 7px;
+  }
+
+  .gallery-dialog-inner {
+    padding: 55px 14px 65px;
+  }
+
+  .gallery-prev {
+    top: auto;
+    bottom: 12px;
+    left: calc(50% - 48px);
+  }
+
+  .gallery-next {
+    top: auto;
+    bottom: 12px;
+    right: calc(50% - 48px);
+  }
+
+  .gallery-full-image {
+    max-height: 65vh;
+    max-height: 65dvh;
+  }
+
+  .gallery-lightbox-caption {
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .gallery-image {
+    height: 195px;
+  }
+}

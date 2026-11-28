@@ -15,12 +15,29 @@ const paths = {
   star: 'm12 0 2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4Z',
 } as const;
 
-type IconProps = { name: keyof typeof paths; className?: string };
+export type IconName = keyof typeof paths;
+
+type IconProps = {
+  name: IconName;
+  className?: string;
+};
 
 // Geometry and currentColor keep decorative icons independent of system fonts.
 export function Icon({ name, className = '' }: IconProps) {
   return (
-    <svg className={`icon ${className}`.trim()} width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+    <svg
+      className={`icon ${className}`.trim()}
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+      focusable="false"
+    >
       <path d={paths[name]} {...(name === 'star' ? { fill: 'currentColor', stroke: 'none' } : {})} />
     </svg>
   );
