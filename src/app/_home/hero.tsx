@@ -59,12 +59,12 @@ export function Hero() {
           </blockquote>
           <div className="actions">
             <Link className="button primary" href="/enseignements">
-              Découvrir les enseignements <Icon name="arrow-up-right" />
+              Écouter ou regarder <Icon name="arrow-up-right" />
             </Link>
             <a href="#le-ministere" className="hero-secondary">
               <span className="circle-arrow" aria-hidden>
                 <Icon name="arrow-down" />
-              </span> Explorer le ministère
+              </span> Le ministère
             </a>
           </div>
         </div>

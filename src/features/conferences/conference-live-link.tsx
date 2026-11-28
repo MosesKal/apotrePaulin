@@ -9,7 +9,7 @@ export function ConferenceLiveLink() {
 
   return (
     <Link className="text-link" href="/conferences#diffusion">
-      <span aria-live="polite">{liveVideo ? 'Regarder le direct' : 'Accéder aux conférences'}</span>
+      <span aria-live="polite">{liveVideo ? 'Regarder le direct' : 'Directs et replays'}</span>
       <Icon name={liveVideo ? 'play' : 'arrow-up-right'} />
     </Link>
   );

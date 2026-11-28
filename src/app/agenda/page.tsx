@@ -2,13 +2,13 @@ import Link from 'next/link';
 import { ExternalLink } from '@/components/external-link';
 import { Icon } from '@/components/icon';
 import { InteriorPage } from '@/components/interior-page';
-import { churchLinks } from '@/components/site/site-details';
+import { churchLinks, localChurchName } from '@/components/site/site-details';
 import { featuredConference } from '@/features/conferences/program';
 
 const heading = {
   label: 'AGENDA DU MINISTÈRE',
-  title: 'Les rencontres du ministère.',
-  intro: 'Retrouvez les conférences de l’École des Lecteurs de la Bible et le calendrier du Camp de Jésus-Christ Bel-Air Fizi.',
+  title: 'Agenda du ministère',
+  intro: `Retrouvez les conférences de l’École des Lecteurs de la Bible et le calendrier de l’${localChurchName}.`,
   photo: 'culte',
 };
 
@@ -27,14 +27,14 @@ export default function AgendaPage() {
             {featuredConference.venue}
           </p>
           <Link href="/conferences#diffusion" className="text-link">
-            Accéder à la diffusion et aux replays <Icon name="play" />
+            Accéder à la diffusion <Icon name="play" />
           </Link>
         </section>
         <section className="contact-option" aria-labelledby="agenda-church">
-          <p className="eyebrow">CAMP DE JÉSUS-CHRIST BEL-AIR FIZI</p>
-          <h2 id="agenda-church">Les événements de l’église</h2>
-          <p>Consultez le calendrier officiel de la paroisse pour les conférences, les cultes spéciaux et les autres rencontres à Lubumbashi.</p>
-          <ExternalLink href={churchLinks.events} className="text-link">Ouvrir le calendrier de l’église</ExternalLink>
+          <p className="eyebrow">{localChurchName.toUpperCase()}</p>
+          <h2 id="agenda-church">Événements de l’église</h2>
+          <p>Conférences, cultes spéciaux et autres rencontres à Lubumbashi.</p>
+          <ExternalLink href={churchLinks.events} className="text-link">Voir le calendrier</ExternalLink>
         </section>
       </div>
     </InteriorPage>

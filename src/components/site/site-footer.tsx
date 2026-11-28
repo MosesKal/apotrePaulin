@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { schoolYouTube } from '@/features/conferences/program';
 import { ExternalLink } from '../external-link';
 import { Icon } from '../icon';
-import { churchLinks, logo } from './site-details';
+import { apostleName, churchLinks, localChurchName, logo } from './site-details';
 
 export function SiteFooter() {
   return (
@@ -30,13 +30,13 @@ export function SiteFooter() {
         </div>
         <div>
           <span className="eyebrow">RESTONS EN LIEN</span>
-          <Link href="/contact">Contact & invitations <Icon name="arrow-up-right" /></Link>
-          <ExternalLink href={churchLinks.home}>Site de l’église Bel-Air Fizi</ExternalLink>
+          <Link href="/contact">Contact et invitations <Icon name="arrow-up-right" /></Link>
+          <ExternalLink href={churchLinks.home}>Site de l’{localChurchName}</ExternalLink>
           <ExternalLink href={schoolYouTube}>L’École sur YouTube</ExternalLink>
         </div>
       </div>
       <div className="footer-bottom wrap">
-        <span>© {new Date().getFullYear()} Paulin Mambwe</span>
+        <span>© {new Date().getFullYear()} {apostleName}</span>
         <span>La Parole au cœur de la vie.</span>
         <a href="#contenu">Retour en haut <Icon name="arrow-up" /></a>
       </div>

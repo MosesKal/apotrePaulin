@@ -25,7 +25,7 @@ export function ConferenceBroadcast() {
         <h2 id="broadcast-title">{video.title}</h2>
         {video.videoId === featuredConference.videoId ? (
           <>
-            <p>{featuredConference.edition} de l’École des Lecteurs de la Bible<br /> Avec l’Apôtre Paulin Mambwe</p>
+            <p>{featuredConference.edition}<br /> Avec l’Apôtre Paulin Mambwe</p>
             <ul className="broadcast-details">
               <li><Icon name="clock" /> <span>{featuredConference.dates}<br />{featuredConference.time}</span></li>
               <li><Icon name="pin" /> <span>{featuredConference.venue}</span></li>
@@ -39,7 +39,7 @@ export function ConferenceBroadcast() {
             Afficher le direct <Icon name="play" />
           </button>
         )}
-        <ExternalLink href={schoolBroadcasts} className="text-link">Voir les directs de l’École</ExternalLink>
+        <ExternalLink href={schoolBroadcasts} className="text-link">Directs sur YouTube</ExternalLink>
       </div>
       <div className="broadcast-media">
         <ConferencePlayer key={video.videoId} video={video} onPlay={() => setSelectedVideo(video)} />

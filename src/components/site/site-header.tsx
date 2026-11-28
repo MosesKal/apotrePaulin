@@ -45,7 +45,7 @@ export function SiteHeader() {
   return (
     <header className="header">
       <div className="nav-wrap">
-        <Link href="/" aria-label="Paulin Mambwe — Accueil" onClick={closeMenu}>
+        <Link href="/" aria-label="Apôtre Paulin Mambwe — Accueil" onClick={closeMenu}>
           <Image {...logo} alt="Apôtre Paulin Mambwe" className="logo" priority />
         </Link>
         <button

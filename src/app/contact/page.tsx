@@ -1,10 +1,10 @@
 import { ExternalLink } from '@/components/external-link';
 import { InteriorPage } from '@/components/interior-page';
-import { churchLinks } from '@/components/site/site-details';
+import { churchLinks, localChurchName } from '@/components/site/site-details';
 
 const heading = {
   label: 'CONTACT & INVITATIONS',
-  title: 'Commençons par un échange.',
+  title: 'Contact et invitations',
   intro: 'Une question sur le ministère, l’École des Lecteurs de la Bible ou une invitation à une rencontre biblique ?',
   photo: 'culte',
 };
@@ -14,21 +14,21 @@ export const metadata = { title: heading.title };
 export default function ContactPage() {
   return (
     <InteriorPage heading={heading} hideContactBanner>
-      <p className="notice">Les coordonnées directes du ministère seront publiées prochainement. Vous pouvez, en attendant, passer par les contacts de l’église Bel-Air Fizi.</p>
+      <p className="notice">Pour toute question ou invitation, passez par l’{localChurchName}.</p>
       <div className="contact-options">
         <div className="contact-option">
           <p className="eyebrow">RENSEIGNEMENTS</p>
-          <h2>Contacter l’église</h2>
-          <p>Retrouvez les coordonnées et les informations de contact sur le site de l’église locale.</p>
+          <h2>Joindre le ministère</h2>
+          <p>Les coordonnées sont disponibles sur le site de l’église.</p>
           <ExternalLink href={churchLinks.contact} className="button dark">
-            Voir les contacts de Bel-Air Fizi
+            Voir les coordonnées
           </ExternalLink>
         </div>
         <div className="contact-option">
           <p className="eyebrow">INVITATIONS</p>
           <h2>Préparer une invitation</h2>
-          <p>Pour faciliter votre échange avec l’équipe, préparez le nom de votre organisation, le lieu, les dates envisagées, le thème et vos coordonnées.</p>
-          <p>La demande pourra être orientée par l’église vers les interlocuteurs du ministère.</p>
+          <p>Indiquez votre organisation, le lieu, les dates envisagées, le thème et vos coordonnées.</p>
+          <p>L’église peut transmettre votre demande au ministère.</p>
         </div>
       </div>
     </InteriorPage>

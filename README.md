@@ -1,4 +1,4 @@
-# Paulin Mambwe — Frontend
+# Apôtre Paulin Mambwe — Frontend
 
 Site local en Next.js App Router, React et TypeScript. Refonte photographique du ministère, navigation persistante, galerie filtrable et visionneuse accessible au clavier.
 
